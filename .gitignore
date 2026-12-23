@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+dist/
+build/
+# Generated database (rebuild with: python -m nz_data_insights run)
+data/*.db

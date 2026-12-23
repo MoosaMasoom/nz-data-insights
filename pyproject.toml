@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nz-data-insights"
+version = "1.0.0"
+description = "Python stdlib + SQLite ETL and SQL analytics over a fictional NZ job-market sample"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+nz-data-insights = "nz_data_insights.cli:main"
+
+[tool.setuptools]
+packages = ["nz_data_insights"]

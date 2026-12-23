@@ -1,0 +1,215 @@
+job_id,title,company,region,role_family,salary,posted_month,applicants,employer_responses,work_mode,employment_type
+JOB-0154,IT Project Manager,Alpine Example Networks Ltd, auckland ,Project Delivery,"$113,000",2025-08,49,11,On-site,Contract
+JOB-0016,Frontend Developer,Harbour Example Tech Ltd,Auckland City,Software Engineering,,2025-02,14,4,Hybrid,Full-time
+JOB-0133,Service Desk Analyst,Tui Example Digital Ltd,Palmerston North,it support,$29/hr,2025-03,47,4,Hybrid,Full-time
+JOB-0151,Project Coordinator,Metro Example Services Ltd,Canterbury,Delivery,"$91,000",2025-06,34,2,On-site,Full-time
+JOB-0137,BI Analyst,Tui Example Digital Ltd, auckland ,Data,NZ$104k,2025-05,47,9,On-site,Contract
+JOB-0050,IT Support Analyst,Harbour Example Tech Ltd,AKL,Help Desk,66000,2025-08,40,7,On-site,Full-time
+JOB-0183,Backend Developer,Harbour Example Tech Ltd,Remote - NZ,Software Developer,"$101,000",2025-12,33,6,Hybrid,Full-time
+JOB-0176,Delivery Lead,Urban Example Analytics Ltd,Canterbury,Project Delivery,NZ$89k,2025-09,20,3,On-site,Part-time
+JOB-0018,Senior Software Engineer,Fern Example Software Ltd,Bay of Plenty,Software Developer,$59/hr,2025-10,24,4,Hybrid,Full-time
+JOB-0069,SOC Analyst,Highland Example Security Ltd,Auckland,Cybersecurity,NZ$117k,2025-10,24,4,Remote,Full-time
+JOB-0142,Senior Software Engineer,Pacific Example Data Ltd,Canterbury,Software Engineering,"$130,000",2025-11,2,0,Hybrid,Part-time
+JOB-0044,BI Analyst,Alpine Example Networks Ltd,AKL,Data & Analytics,$102k-$114k,2025-03,6,0,On-site,Full-time
+JOB-0180,Cloud Support Engineer,Pacific Example Data Ltd,Hamilton,Cloud,NZ$102k,2025-05,9,2,Hybrid,Full-time
+JOB-0192,Full Stack Developer,River Example Consulting Ltd, auckland ,Software Engineering,127000,2025-10,28,2,On-site,Full-time
+JOB-0136,Senior Service Desk Analyst,Fern Example Software Ltd,WLG,it support,$43/hr,2025-07,42,10,On-site,Full-time
+JOB-0025,Software Engineer,Kowhai Example Solutions Ltd,BOP,Software Engineering,108000,2025-08,25,3,Hybrid,Full-time
+JOB-0102,Senior Cloud Engineer,Kowhai Example Solutions Ltd,Auckland,Cloud Engineering,NZ$156k,2025-10,3,0,Remote,Full-time
+JOB-0068,Reporting Analyst,Northern Example Group Ltd,Hamilton,Data Analyst,"$96,000",2025-12,53,8,Hybrid,Full-time
+JOB-0198,Full Stack Developer,Alpine Example Networks Ltd,Wellington City,Software Developer,"$115,000",2025-09,19,3,On-site,Full-time
+JOB-0108,Senior Data Analyst,Northern Example Group Ltd,Auckland City,Data Analyst,132000,2025-05,24,3,Hybrid,Full-time
+JOB-0031,Reporting Analyst,Alpine Example Networks Ltd,Wellington City,Data,112000,2025-04,29,4,On-site,Full-time
+JOB-0073,Software Engineer,Pacific Example Data Ltd,Christchurch,Software Engineering,"$109,000",2025-01,2,0,On-site,Full-time
+JOB-0134,Senior Data Analyst,Southern Example Labs Ltd, auckland ,Data,"$116,000",2025-12,2,0,Hybrid,Contract
+JOB-0191,Service Desk Analyst,Kowhai Example Solutions Ltd,BOP,IT Support,NZ$66k,2025-08,,,Hybrid,Contract
+JOB-0182,Backend Developer,Coastal Example Platforms Ltd,Auckland,Software,$55/hr,2025-11,22,2,On-site,Full-time
+JOB-0099,Azure Cloud Engineer,Fern Example Software Ltd,CHCH,cloud engineer,"$104,000",2025-01,17,3,On-site,Full-time
+JOB-0032,Full Stack Developer,Northern Example Group Ltd,Dunedin,Software,Not disclosed,2025-07,2,0,Remote,Full-time
+JOB-0159,IT Support Analyst,Alpine Example Networks Ltd,Waikato,Service Desk,,2025-12,26,2,Remote,Contract
+JOB-0138,Analytics Engineer,Northern Example Group Ltd,Auckland City,Data,"$113,000",2025-09,14,2,Hybrid,Contract
+JOB-0092,Data Analyst,Summit Example IT Ltd,Canterbury,Data,NZ$82k,2025-05,33,4,On-site,Full-time
+JOB-0118,Senior Data Analyst,Northern Example Group Ltd,Palmerston North,Data Analyst,109000,2025-05,7,1,On-site,Contract
+JOB-0052,Senior Cloud Engineer,Urban Example Analytics Ltd,Wellington City,cloud engineer,"$137,000",2025-05,12,2,Remote,Full-time
+JOB-0037,Senior Software Engineer,Coastal Example Platforms Ltd,Wellington City,Software Developer,$128k-$144k,2025-07,33,4,Hybrid,Full-time
+JOB-0040,Backend Developer,Kauri Example Systems Ltd,Remote (NZ),Software Engineering,"$118,000",2025-07,38,3,Remote,Full-time
+JOB-0094,Senior Service Desk Analyst,Kowhai Example Solutions Ltd,WLG,IT Support,,2025-05,33,3,On-site,Full-time
+JOB-0204,Analytics Engineer,River Example Consulting Ltd,Wellington,Data Analyst,$95k-$107k,2025-05,20,3,Hybrid,Full-time
+JOB-0151,Project Coordinator,Metro Example Services Ltd,Canterbury,Delivery,"$91,000",2025-06,34,2,On-site,Full-time
+JOB-0079,Azure Cloud Engineer,Pacific Example Data Ltd,Wellington City,cloud engineer,N/A,2025-07,14,1,Hybrid,Contract
+JOB-0165,Desktop Support Engineer,Tui Example Digital Ltd,AKL,it support,Not disclosed,2025-01,31,8,Hybrid,Full-time
+JOB-0041,Cloud Platform Engineer,River Example Consulting Ltd,NZ Remote,cloud engineer,NZ$130k,2025-01,7,1,On-site,Full-time
+JOB-0153,Senior Software Engineer,River Example Consulting Ltd,Bay of Plenty,Software,$56/hr,2025-06,8,1,Remote,Full-time
+JOB-0027,Business Analyst,Pacific Example Data Ltd,Auckland City,Project Management,110000,2025-08,28,6,Hybrid,Full-time
+JOB-0105,Delivery Lead,River Example Consulting Ltd,Manawatu-Whanganui,Project Delivery,$50/hr,2025-05,20,4,On-site,Part-time
+JOB-0203,Senior Data Analyst,River Example Consulting Ltd, auckland ,Data,108000,2025-06,21,3,On-site,Full-time
+JOB-0017,Senior Cloud Engineer,Kauri Example Systems Ltd,Auckland City,Cloud Engineering,"$160,000",2025-12,3,0,Hybrid,Full-time
+JOB-0028,Desktop Support Engineer,Highland Example Security Ltd,Palmerston North,IT Support,N/A,2025-11,44,3,On-site,Full-time
+JOB-0082,Information Security Analyst,Metro Example Services Ltd,NZ Remote,Cybersecurity,"$101,000",2025-09,19,3,Hybrid,Contract
+JOB-0007,Full Stack Developer,Coastal Example Platforms Ltd,Wellington,Software,"$116,000",2025-09,8,1,Remote,Part-time
+JOB-0026,Analytics Engineer,Northern Example Group Ltd,Auckland,Data & Analytics,,2025-02,22,1,Hybrid,Full-time
+JOB-0169,Service Desk Analyst,Summit Example IT Ltd,Wellington,IT Support,NZ$67k,2025-01,,,On-site,Full-time
+JOB-0056,Reporting Analyst,Southern Example Labs Ltd,WLG,Data Analyst,NZ$106k,2025-06,13,2,Hybrid,Full-time
+JOB-0039,Senior Data Analyst,Northern Example Group Ltd,AKL,Data & Analytics,Not disclosed,2025-03,40,3,Remote,Full-time
+JOB-0067,IT Support Technician,Fern Example Software Ltd,WLG,Service Desk,$66k-$74k,2025-08,32,6,On-site,Contract
+JOB-0036,IT Support Technician,Pacific Example Data Ltd,BOP,Help Desk,67000,2025-01,50,3,On-site,Full-time
+JOB-0123,Data Analyst,Fern Example Software Ltd,Canterbury,Data & Analytics,NZ$103k,2025-11,16,2,On-site,Full-time
+JOB-0200,Full Stack Developer,Northern Example Group Ltd,AKL,Software Developer,NZ$121k,2025-08,27,7,Hybrid,Full-time
+JOB-0140,Delivery Lead,Tui Example Digital Ltd,Palmerston North,Delivery,$86k-$96k,2025-03,31,6,Hybrid,Full-time
+JOB-0149,Business Analyst,River Example Consulting Ltd,Christchurch,Project Delivery,89000,2025-11,33,7,On-site,Full-time
+JOB-0053,Cloud Platform Engineer,Summit Example IT Ltd,Tauranga,Cloud Engineering,"$120,000",2025-06,57,11,Hybrid,Full-time
+JOB-0076,Desktop Support Engineer,Kauri Example Systems Ltd,Canterbury,Service Desk,$62k-$70k,2025-06,65,11,Hybrid,Full-time
+JOB-0024,Software Engineer,Tui Example Digital Ltd,Wellington,Software Developer,Not disclosed,2025-07,29,7,Remote,Full-time
+JOB-0126,Security Analyst,Northern Example Group Ltd,Dunedin,Cyber Security,$101k-$113k,2025-05,35,2,Hybrid,Full-time
+JOB-0074,IT Support Analyst,Southern Example Labs Ltd, auckland ,Help Desk,71000,2025-09,44,8,Hybrid,Full-time
+JOB-0034,Full Stack Developer,Kowhai Example Solutions Ltd,BOP,Software Engineering,Not disclosed,2025-02,27,7,On-site,Full-time
+JOB-0139,Backend Developer,Northern Example Group Ltd, auckland ,Software Engineering,$118k-$132k,2025-05,32,7,Hybrid,Full-time
+JOB-0088,Analytics Engineer,Summit Example IT Ltd,Remote (NZ),Data Analyst,NZ$100k,2025-10,17,4,Hybrid,Full-time
+JOB-0196,Cloud Support Engineer,Alpine Example Networks Ltd,CHCH,cloud engineer,"$115,000",2025-10,27,7,On-site,Full-time
+JOB-0158,Frontend Developer,Pacific Example Data Ltd,Auckland City,Software Developer,"$131,000",2025-04,26,6,Hybrid,Contract
+JOB-9102,SOC Analyst,Northern Example Group Ltd,Hamilton/Waikato,Cybersecurity,$54/hr,2025-13,30,5,On-site,Full-time
+JOB-0202,Service Desk Analyst,Harbour Example Tech Ltd,Auckland,IT Support,81000,2025-01,41,4,Hybrid,Full-time
+JOB-0157,IT Project Manager,Alpine Example Networks Ltd,WLG,Delivery,NZ$107k,2025-03,28,2,Hybrid,Contract
+JOB-0001,Security Analyst,Tui Example Digital Ltd,Wellington,Security,104000,2025-09,34,8,Remote,Full-time
+JOB-0003,Azure Cloud Engineer,Metro Example Services Ltd,AKL,Cloud,"$125,000",2025-12,3,0,On-site,Full-time
+JOB-0130,IT Support Analyst,Kauri Example Systems Ltd,Wellington City,Help Desk,"$71,000",2025-05,38,8,On-site,Full-time
+JOB-0088,Analytics Engineer,Summit Example IT Ltd,Remote (NZ),Data Analyst,NZ$100k,2025-10,17,4,Hybrid,Full-time
+JOB-0124,Reporting Analyst,Kauri Example Systems Ltd,Wellington City,Data,"$101,000",2025-01,23,4,Hybrid,Full-time
+JOB-0187,Azure Cloud Engineer,Northern Example Group Ltd,Wellington,cloud engineer,$57/hr,2025-02,2,0,Remote,Full-time
+JOB-0173,Desktop Support Engineer,Harbour Example Tech Ltd,Hamilton,Help Desk,$34/hr,2025-03,25,6,On-site,Part-time
+JOB-0009,Senior Software Engineer,Southern Example Labs Ltd,Manawatu-Whanganui,Software Engineering,$123k-$139k,2025-06,,,Hybrid,Full-time
+JOB-0058,Analytics Engineer,Alpine Example Networks Ltd,Wellington City,Data,"$96,000",2025-07,41,11,Hybrid,Full-time
+JOB-0106,Senior Software Engineer,Pacific Example Data Ltd,Wellington,Software,NZ$133k,2025-12,18,4,On-site,Full-time
+JOB-0091,Senior Cloud Engineer,Northern Example Group Ltd, auckland ,Cloud,"$136,000",2025-02,18,5,Hybrid,Full-time
+JOB-0008,BI Analyst,Summit Example IT Ltd,Wellington City,Data Analyst,97000,2025-06,24,4,Hybrid,Part-time
+JOB-0177,Cloud Support Engineer,Kauri Example Systems Ltd,Waikato,Cloud Engineering,N/A,2025-05,17,4,On-site,Contract
+JOB-0005,Project Coordinator,Kauri Example Systems Ltd,Remote - NZ,Project Management,$46/hr,2025-03,18,3,Remote,Full-time
+JOB-0184,Delivery Lead,Urban Example Analytics Ltd,Canterbury,Project Delivery,NZ$89k,2025-10,16,3,Hybrid,Full-time
+JOB-0033,Service Desk Analyst,Pacific Example Data Ltd,Auckland City,IT Support,82000,2025-03,15,4,Hybrid,Full-time
+JOB-0161,Information Security Analyst,Coastal Example Platforms Ltd,Auckland City,Cybersecurity,NZ$104k,2025-06,39,10,On-site,Full-time
+JOB-0096,Senior Cloud Engineer,Kauri Example Systems Ltd,Hamilton,Cloud Engineering,NZ$142k,2025-03,21,4,On-site,Contract
+JOB-0051,Frontend Developer,Aotearoa Example Cloud Ltd,WLG,Software Engineering,114000,2025-02,25,5,Hybrid,Full-time
+JOB-0125,Service Desk Analyst,Kauri Example Systems Ltd,Dunedin,it support,"$63,000",2025-09,13,4,On-site,Full-time
+JOB-0062,Senior Service Desk Analyst,Tui Example Digital Ltd,Tauranga,IT Support,NZ$84k,2025-03,43,12,Hybrid,Full-time
+JOB-0128,Backend Developer,Fern Example Software Ltd,Waikato,Software,NZ$120k,2025-02,15,2,On-site,Full-time
+JOB-0119,Senior Cloud Engineer,Northern Example Group Ltd,Hamilton,cloud engineer,115000,2025-06,28,5,Remote,Full-time
+JOB-0111,Backend Developer,Summit Example IT Ltd,Hamilton/Waikato,Software Engineering,$50/hr,2025-10,,,Hybrid,Full-time
+JOB-0021,Service Desk Analyst,Highland Example Security Ltd,Auckland City,it support,"$71,000",2025-07,54,12,On-site,Full-time
+JOB-0081,IT Project Manager,Alpine Example Networks Ltd,Tauranga,Project Management,"$105,000",2025-03,26,3,On-site,Full-time
+JOB-0166,Service Desk Analyst,Northern Example Group Ltd,Auckland City,it support,74000,2025-05,40,3,On-site,Full-time
+JOB-0117,Delivery Lead,Pacific Example Data Ltd, auckland ,Delivery,113000,2025-09,22,3,Hybrid,Full-time
+JOB-0170,Software Engineer,Harbour Example Tech Ltd,WLG,Software,129000,2025-10,16,4,Hybrid,Full-time
+JOB-0186,Senior Service Desk Analyst,Northern Example Group Ltd,Auckland,Service Desk,"$88,000",2025-03,33,4,Hybrid,Full-time
+JOB-0109,IT Support Technician,Kowhai Example Solutions Ltd,Bay of Plenty,IT Support,$29/hr,2025-04,63,15,On-site,Full-time
+JOB-0015,Service Desk Analyst,Tui Example Digital Ltd,WLG,it support,73000,2025-04,43,10,Hybrid,Full-time
+JOB-9101,Security Analyst,Tui Example Digital Ltd,,Security,104000,2025-09,34,8,Remote,Full-time
+JOB-0080,Cloud Support Engineer,Alpine Example Networks Ltd,Waikato,Cloud,"$98,000",2025-09,18,2,On-site,Full-time
+JOB-0048,Backend Developer,Coastal Example Platforms Ltd,AKL,Software Engineering,"$119,000",2025-09,13,1,Hybrid,Full-time
+JOB-0127,Senior Service Desk Analyst,Coastal Example Platforms Ltd,NZ Remote,Help Desk,$78k-$88k,2025-07,28,7,Hybrid,Full-time
+JOB-9000,Cloud Support Engineer,Northern Example Group Ltd,Hamilton,Cloud,101000,2025-09,6,1,On-site,Full-time
+JOB-0147,Senior Service Desk Analyst,Kowhai Example Solutions Ltd,Remote - NZ,IT Support,"$82,000",2025-11,18,4,Remote,Full-time
+JOB-0071,Software Engineer,Fern Example Software Ltd,Wellington,Software Engineering,124000,2025-10,17,4,Remote,Full-time
+JOB-0141,Frontend Developer,Northern Example Group Ltd, auckland ,Software Engineering,$113k-$127k,2025-09,16,3,Hybrid,Full-time
+JOB-0093,IT Support Technician,Metro Example Services Ltd,CHCH,it support,"$62,000",2025-05,40,4,On-site,Full-time
+JOB-0066,SOC Analyst,Alpine Example Networks Ltd,BOP,Cyber Security,NZ$94k,2025-11,15,4,Hybrid,Full-time
+JOB-0047,Cloud Platform Engineer,Harbour Example Tech Ltd,Tauranga,cloud engineer,$97k-$109k,2025-05,33,3,On-site,Full-time
+JOB-0023,Reporting Analyst,River Example Consulting Ltd,Waikato,Data,$48/hr,2025-07,23,3,On-site,Full-time
+JOB-0002,SOC Analyst,Northern Example Group Ltd,Hamilton/Waikato,Cybersecurity,$54/hr,2025-03,30,5,On-site,Full-time
+JOB-0004,Azure Cloud Engineer,Aotearoa Example Cloud Ltd,Auckland,Cloud Engineering,"$136,000",2025-10,12,1,On-site,Full-time
+JOB-0190,Senior Data Analyst,River Example Consulting Ltd,Tauranga,Data & Analytics,NZ$108k,2025-02,25,4,Hybrid,Full-time
+JOB-0019,Full Stack Developer,Tui Example Digital Ltd,Remote - NZ,Software Developer,$56/hr,2025-11,47,10,On-site,Full-time
+JOB-0022,Cloud Engineer,Kauri Example Systems Ltd,Wellington City,Cloud,$58/hr,2025-04,30,5,Hybrid,Full-time
+JOB-0135,IT Support Analyst,Summit Example IT Ltd,Auckland City,Help Desk,NZ$75k,2025-05,3,0,Remote,Full-time
+JOB-0065,Senior Data Analyst,Alpine Example Networks Ltd,Auckland,Data,Not disclosed,2025-02,22,4,Hybrid,Full-time
+JOB-0189,Senior Software Engineer,Coastal Example Platforms Ltd,Remote - NZ,Software Developer,$135k-$153k,2025-02,10,3,Remote,Full-time
+JOB-9001,Cloud Engineer,River Example Consulting Ltd,Hamilton/Waikato,Cloud Engineering,$114k-$128k,2025-09,27,2,Hybrid,Full-time
+JOB-0064,SOC Analyst,Fern Example Software Ltd,AKL,Security,,2025-10,24,5,Hybrid,Full-time
+JOB-0035,Azure Cloud Engineer,Highland Example Security Ltd,Auckland,Cloud Engineering,"$145,000",2025-07,9,2,Hybrid,Full-time
+JOB-0013,Cloud Support Engineer,Northern Example Group Ltd,Hamilton,Cloud,101000,2025-09,6,1,On-site,Full-time
+JOB-0059,Cloud Engineer,Urban Example Analytics Ltd,Canterbury,cloud engineer,$104k-$118k,2025-12,39,5,On-site,Full-time
+JOB-0181,Full Stack Developer,Metro Example Services Ltd,Auckland City,Software Developer,N/A,2025-09,10,1,Hybrid,Full-time
+JOB-0014,Desktop Support Engineer,Kauri Example Systems Ltd,Remote (NZ),Help Desk,"$79,000",2025-04,37,9,On-site,Full-time
+JOB-0188,Software Engineer,Pacific Example Data Ltd,Tauranga,Software,"$102,000",2025-04,19,4,Remote,Full-time
+JOB-0120,Cyber Security Engineer,Summit Example IT Ltd,Manawatu-Whanganui,Cybersecurity,98000,2025-10,46,6,On-site,Full-time
+JOB-0107,Senior Software Engineer,Southern Example Labs Ltd,Auckland City,Software Engineering,132000,2025-10,11,3,Hybrid,Full-time
+JOB-0148,IT Support Analyst,Aotearoa Example Cloud Ltd,Wellington City,it support,"$70,000",2025-02,31,9,Remote,Full-time
+JOB-0164,Senior Data Analyst,Harbour Example Tech Ltd,AKL,Data Analyst,NZ$113k,2025-08,3,1,Hybrid,Full-time
+JOB-0195,Security Analyst,Summit Example IT Ltd,Wellington City,Cybersecurity,"$104,000",2025-01,4,1,Hybrid,Full-time
+JOB-0162,Azure Cloud Engineer,Alpine Example Networks Ltd,NZ Remote,Cloud,127000,2025-09,21,4,Hybrid,Full-time
+JOB-0163,Senior Data Analyst,Northern Example Group Ltd,Wellington,Data & Analytics,$62/hr,2025-06,,,On-site,Full-time
+JOB-0150,BI Analyst,Metro Example Services Ltd,Wellington,Data,N/A,2025-07,23,6,Hybrid,Full-time
+JOB-0090,Project Coordinator,River Example Consulting Ltd, auckland ,Delivery,$109k-$123k,2025-06,2,0,On-site,Full-time
+JOB-0043,Delivery Lead,Harbour Example Tech Ltd,AKL,Project Delivery,"$104,000",2025-10,52,13,Hybrid,Full-time
+JOB-0112,Desktop Support Engineer,Pacific Example Data Ltd,AKL,IT Support,78000,2025-01,43,4,Hybrid,Contract
+JOB-0072,IT Support Technician,Tui Example Digital Ltd,Auckland,it support,$71k-$81k,2025-04,13,3,On-site,Full-time
+JOB-0178,Azure Cloud Engineer,Northern Example Group Ltd,NZ Remote,Cloud Engineering,$54/hr,2025-06,12,1,Hybrid,Full-time
+JOB-0185,Delivery Lead,Northern Example Group Ltd,Tauranga,Delivery,"$107,000",2025-08,24,3,Hybrid,Contract
+JOB-0129,SOC Analyst,Northern Example Group Ltd,Auckland City,Security,N/A,2025-08,9,2,Remote,Part-time
+JOB-0097,Senior Data Analyst,River Example Consulting Ltd,Auckland City,Data,"$138,000",2025-05,21,3,Hybrid,Full-time
+JOB-0110,Software Engineer,Highland Example Security Ltd,Auckland,Software,"$120,000",2025-03,47,8,On-site,Contract
+JOB-0115,Senior Software Engineer,Northern Example Group Ltd,AKL,Software Developer,NZ$159k,2025-05,2,0,Hybrid,Full-time
+JOB-0121,Data Analyst,Fern Example Software Ltd,CHCH,Data,$42/hr,2025-01,16,3,Hybrid,Full-time
+JOB-0172,Cloud Support Engineer,Kauri Example Systems Ltd,WLG,cloud engineer,$54/hr,2025-03,40,9,Hybrid,Full-time
+JOB-0145,Desktop Support Engineer,Northern Example Group Ltd,Dunedin,Service Desk,"$63,000",2025-03,48,3,Hybrid,Full-time
+JOB-0193,Senior Software Engineer,Northern Example Group Ltd,Wellington City,Software,127000,2025-09,21,3,Hybrid,Full-time
+JOB-0104,Senior Service Desk Analyst,River Example Consulting Ltd,Wellington,it support,$85k-$95k,2025-11,21,2,Hybrid,Full-time
+JOB-0077,Analytics Engineer,Southern Example Labs Ltd,Wellington,Data,$105k-$119k,2025-11,26,4,Hybrid,Full-time
+JOB-0175,IT Support Technician,Kowhai Example Solutions Ltd,Waikato,Service Desk,65000,2025-09,35,8,Hybrid,Full-time
+JOB-0101,Cloud Support Engineer,Urban Example Analytics Ltd,Auckland,Cloud,140000,2025-10,16,3,Hybrid,Part-time
+JOB-0160,Frontend Developer,Southern Example Labs Ltd,Remote - NZ,Software,NZ$115k,2025-06,2,0,On-site,Full-time
+JOB-0085,Senior Software Engineer,River Example Consulting Ltd,Waikato,Software,122000,2025-10,19,5,Hybrid,Full-time
+JOB-0114,Software Engineer,Metro Example Services Ltd,AKL,Software Engineering,$110k-$124k,2025-04,22,5,Hybrid,Full-time
+JOB-0152,Senior Service Desk Analyst,Kauri Example Systems Ltd,Auckland City,Service Desk,$75k-$85k,2025-05,59,16,Hybrid,Full-time
+JOB-0143,Cloud Engineer,Northern Example Group Ltd,Auckland City,Cloud,"$138,000",2025-12,11,2,On-site,Contract
+JOB-0054,Information Security Analyst,Aotearoa Example Cloud Ltd,Remote (NZ),Cybersecurity,$51/hr,2025-09,27,3,On-site,Full-time
+JOB-0113,Reporting Analyst,Summit Example IT Ltd,WLG,Data & Analytics,"$104,000",2025-04,26,3,On-site,Full-time
+JOB-0174,Full Stack Developer,River Example Consulting Ltd,AKL,Software,N/A,2025-04,2,0,Hybrid,Full-time
+JOB-0010,Desktop Support Engineer,Kowhai Example Solutions Ltd,AKL,Help Desk,"$76,000",2025-11,14,3,On-site,Full-time
+JOB-0063,Desktop Support Engineer,Summit Example IT Ltd,Hamilton,it support,62000,2025-08,48,8,On-site,Full-time
+JOB-0103,BI Analyst,Aotearoa Example Cloud Ltd,Manawatu-Whanganui,Data Analyst,NZ$80k,2025-06,2,1,Remote,Contract
+JOB-0006,Reporting Analyst,Tui Example Digital Ltd,Auckland City,Data,"$98,000",2025-06,22,6,Hybrid,Full-time
+JOB-0131,Senior Service Desk Analyst,Aotearoa Example Cloud Ltd,Remote - NZ,it support,NZ$81k,2025-03,16,1,Hybrid,Full-time
+JOB-9104,Project Coordinator,Kauri Example Systems Ltd,Remote - NZ,Wizardry,$46/hr,2025-03,18,3,Remote,Full-time
+JOB-0171,Senior Cloud Engineer,Summit Example IT Ltd,Waikato,cloud engineer,$63/hr,2025-08,25,2,Hybrid,Full-time
+JOB-0201,Full Stack Developer,Aotearoa Example Cloud Ltd,Christchurch,Software Engineering,119000,2025-08,2,0,On-site,Full-time
+JOB-0011,IT Project Manager,Fern Example Software Ltd,Auckland City,Project Delivery,101000,2025-08,25,7,On-site,Full-time
+JOB-0083,IT Support Analyst,Harbour Example Tech Ltd,AKL,IT Support,69000,2025-10,,,Remote,Part-time
+JOB-0167,Senior Service Desk Analyst,Aotearoa Example Cloud Ltd,Christchurch,Service Desk,79000,2025-01,20,2,Hybrid,Full-time
+JOB-0004,Azure Cloud Engineer,Aotearoa Example Cloud Ltd,Auckland,Cloud Engineering,"$136,000",2025-10,12,1,On-site,Full-time
+JOB-0070,BI Analyst,Coastal Example Platforms Ltd,WLG,Data & Analytics,"$93,000",2025-03,44,9,Hybrid,Full-time
+JOB-0049,Senior Software Engineer,Fern Example Software Ltd,AKL,Software Developer,$72/hr,2025-01,30,4,Hybrid,Full-time
+JOB-0055,Service Desk Analyst,Alpine Example Networks Ltd,Dunedin,Service Desk,"$68,000",2025-03,61,15,On-site,Full-time
+JOB-0042,Full Stack Developer,Metro Example Services Ltd,Waikato,Software,$46/hr,2025-08,12,3,Hybrid,Contract
+JOB-0199,IT Project Manager,Highland Example Security Ltd,Wellington City,Project Delivery,"$99,000",2025-05,36,8,Hybrid,Full-time
+JOB-0046,Cloud Support Engineer,Kauri Example Systems Ltd,AKL,Cloud,NZ$133k,2025-06,13,3,Hybrid,Contract
+JOB-0087,IT Support Analyst,Summit Example IT Ltd,WLG,it support,$69k-$77k,2025-04,19,1,Hybrid,Contract
+JOB-0078,Cloud Support Engineer,Kauri Example Systems Ltd,Auckland City,Cloud Engineering,$54/hr,2025-10,32,5,Hybrid,Full-time
+JOB-0179,Information Security Analyst,River Example Consulting Ltd,Wellington City,Security,108000,2025-12,42,10,Hybrid,Part-time
+JOB-0168,Delivery Lead,Tui Example Digital Ltd,Remote - NZ,Project Delivery,NZ$105k,2025-09,14,2,Remote,Contract
+JOB-0098,Frontend Developer,Northern Example Group Ltd,Remote (NZ),Software Engineering,108000,2025-02,33,9,Remote,Full-time
+JOB-0155,Software Engineer,Fern Example Software Ltd,WLG,Software,$123k-$139k,2025-10,19,5,On-site,Part-time
+JOB-0146,IT Project Manager,Urban Example Analytics Ltd,Hamilton/Waikato,Project Management,N/A,2025-03,18,2,Hybrid,Full-time
+JOB-0132,Backend Developer,Fern Example Software Ltd,Wellington,Software Engineering,"$124,000",2025-08,5,1,On-site,Full-time
+JOB-0029,IT Support Analyst,Alpine Example Networks Ltd,Christchurch,IT Support,60000,2025-09,30,8,On-site,Full-time
+JOB-0197,Senior Software Engineer,Summit Example IT Ltd,Otago,Software,"$105,000",2025-06,32,2,Hybrid,Full-time
+JOB-0144,Backend Developer,Urban Example Analytics Ltd,CHCH,Software Engineering,$56/hr,2025-05,25,2,Hybrid,Full-time
+JOB-0116,Backend Developer,Harbour Example Tech Ltd, auckland ,Software,NZ$121k,2025-05,32,5,Remote,Full-time
+JOB-0012,Security Analyst,Kowhai Example Solutions Ltd,Wellington,Cybersecurity,$118k-$132k,2025-07,16,2,On-site,Full-time
+JOB-9103,,Metro Example Services Ltd,AKL,Cloud,"$125,000",2025-12,3,0,On-site,Full-time
+JOB-0086,Full Stack Developer,Highland Example Security Ltd,NZ Remote,Software,,2025-11,2,0,Hybrid,Full-time
+JOB-0057,IT Support Technician,Highland Example Security Ltd,Wellington City,it support,"$81,000",2025-06,2,0,Hybrid,Full-time
+JOB-0084,Service Desk Analyst,Summit Example IT Ltd,Remote - NZ,Service Desk,NZ$74k,2025-02,33,8,Hybrid,Full-time
+JOB-0156,Cloud Platform Engineer,Southern Example Labs Ltd,BOP,Cloud,,2025-11,26,6,Hybrid,Full-time
+JOB-0060,IT Support Technician,Kauri Example Systems Ltd,Auckland,IT Support,"$82,000",2025-06,45,4,Hybrid,Full-time
+JOB-0100,Cloud Engineer,River Example Consulting Ltd,Hamilton/Waikato,Cloud Engineering,$114k-$128k,2025-09,27,2,Hybrid,Full-time
+JOB-0122,Reporting Analyst,Northern Example Group Ltd,Auckland City,Data & Analytics,NZ$109k,2025-06,34,4,Hybrid,Full-time
+JOB-0194,Frontend Developer,Summit Example IT Ltd,Christchurch,Software,104000,2025-11,49,6,Remote,Full-time
+JOB-0089,SOC Analyst,Alpine Example Networks Ltd,Remote - NZ,Cybersecurity,"$101,000",2025-09,50,8,Remote,Full-time
+JOB-0045,Cloud Engineer,Metro Example Services Ltd,Hamilton/Waikato,Cloud,NZ$107k,2025-09,34,3,Hybrid,Full-time
+JOB-0095,Azure Cloud Engineer,Summit Example IT Ltd,Remote - NZ,Cloud Engineering,N/A,2025-10,44,11,Hybrid,Full-time
+JOB-0030,Desktop Support Engineer,Harbour Example Tech Ltd,NZ Remote,Service Desk,Not disclosed,2025-07,23,5,Hybrid,Full-time
+JOB-0061,Full Stack Developer,Pacific Example Data Ltd, auckland ,Software,"$130,000",2025-06,8,1,On-site,Part-time
+JOB-0041,Cloud Platform Engineer,River Example Consulting Ltd,NZ Remote,cloud engineer,NZ$130k,2025-01,7,1,On-site,Full-time
+JOB-0020,Cloud Platform Engineer,River Example Consulting Ltd,Auckland City,cloud engineer,NZ$117k,2025-09,20,2,On-site,Full-time
+JOB-0075,IT Support Technician,Coastal Example Platforms Ltd,NZ Remote,Service Desk,NZ$67k,2025-04,50,14,Hybrid,Full-time
+JOB-0038,Backend Developer,Pacific Example Data Ltd,Wellington City,Software,$56/hr,2025-03,58,10,Hybrid,Full-time
